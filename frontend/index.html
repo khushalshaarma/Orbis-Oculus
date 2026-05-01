@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WorldView</title>
+    <!-- Cesium static assets (widgets CSS) -->
+    <script>window.CESIUM_BASE_URL = '/cesium';</script>
+    <link rel="stylesheet" href="/cesium/Widgets/widgets.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Cesium script must be loaded before the app to expose global `Cesium` -->
+    <script src="/cesium/Cesium.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
